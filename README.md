@@ -35,7 +35,7 @@ The Rust SDK is licensed under either of the following, at your option:
 - Apache License, Version 2.0, (LICENSE-APACHE or https://www.apache.org/licenses/LICENSE-2.0)
 - MIT License (LICENSE-MIT or https://opensource.org/licenses/MIT)
 
-[backend plugins]: https://grafana.com/docs/grafana/latest/developers/plugins/backend/
+[backend plugins]: https://grafana.com/developers/plugin-tools/key-concepts/backend-plugins/
 [cargo-release]: https://crates.io/crates/cargo-release
 [go]: https://pkg.go.dev/github.com/grafana/grafana-plugin-sdk-go
 [grafana-rs-datasource]: https://github.com/toddtreece/grafana-rs-datasource
