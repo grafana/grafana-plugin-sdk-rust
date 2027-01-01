@@ -23,7 +23,7 @@ jobs:
           persist-credentials: false
 
       - name: Install Rust toolchain
-        uses: moonrepo/setup-rust@abb2d32350334249b178c401e5ec5836e0cd88d3 # v1.3.0
+        uses: moonrepo/setup-rust@b64bf16f30cb14b28815805a8e5006745f32b2cf # v1.3.1
 
       - name: Run cargo check
         run: cargo check --features reqwest --all-targets
@@ -38,7 +38,7 @@ jobs:
           persist-credentials: false
 
       - name: Install Rust toolchain
-        uses: moonrepo/setup-rust@abb2d32350334249b178c401e5ec5836e0cd88d3 # v1.3.0
+        uses: moonrepo/setup-rust@b64bf16f30cb14b28815805a8e5006745f32b2cf # v1.3.1
 
       - name: Run cargo test
         run: cargo test --features reqwest --all-targets
@@ -53,7 +53,7 @@ jobs:
           persist-credentials: false
 
       - name: Install Rust toolchain
-        uses: moonrepo/setup-rust@abb2d32350334249b178c401e5ec5836e0cd88d3 # v1.3.0
+        uses: moonrepo/setup-rust@b64bf16f30cb14b28815805a8e5006745f32b2cf # v1.3.1
         with:
           components: rustfmt
 
@@ -70,7 +70,7 @@ jobs:
           persist-credentials: false
 
       - name: Install Rust toolchain
-        uses: moonrepo/setup-rust@abb2d32350334249b178c401e5ec5836e0cd88d3 # v1.3.0
+        uses: moonrepo/setup-rust@b64bf16f30cb14b28815805a8e5006745f32b2cf # v1.3.1
         with:
           components: clippy
 
@@ -89,7 +89,7 @@ jobs:
           persist-credentials: false
 
       - name: Install Rust toolchain
-        uses: moonrepo/setup-rust@abb2d32350334249b178c401e5ec5836e0cd88d3 # v1.3.0
+        uses: moonrepo/setup-rust@b64bf16f30cb14b28815805a8e5006745f32b2cf # v1.3.1
 
       - name: Run cargo doc
         run: cargo doc --no-deps --features reqwest --document-private-items
